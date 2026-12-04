@@ -23,7 +23,7 @@
     "@erseco/autofirma-client": "^1.9.3"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "@wordpress/env": "^12.2.0",
     "esbuild": "^0.28.2",
     "jsdom": "^31.0.1",
