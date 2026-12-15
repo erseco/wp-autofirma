@@ -118,7 +118,6 @@ actualizarlas.
 | Skill                                                                                 | Origen                                        |
 | ------------------------------------------------------------------------------------- | --------------------------------------------- |
 | `wp-plugin-development`, `wp-rest-api`, `wp-plugin-directory-guidelines`, `blueprint` | `WordPress/agent-skills`, GPL-2.0-or-later    |
-| `security-audit`                                                                      | `ateeducacion/wp-decker`                      |
 | `wp-plugin-security`                                                                  | `fernandotellado/ai-skills`, GPL-2.0-or-later |
 
 ## Documentación de arquitectura
